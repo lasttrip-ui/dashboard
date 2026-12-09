@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T07:46:24.077Z",
+  "lastUpdated": "2026-12-09T06:52:53.882Z",
   "summary": {
     "currency": "EUR",
-    "netLiquidation": 46508.44,
-    "equityWithLoanValue": 46508.44,
+    "netLiquidation": 46007.88,
+    "equityWithLoanValue": 46007.88,
     "buyingPower": 0,
     "grossPositionValue": 79422.77,
-    "totalCashValue": -2118.91,
+    "totalCashValue": -2158.83,
     "availableFunds": -470.51,
     "initialMargin": 36706.74,
     "maintenanceMargin": 32935.29,
@@ -74,11 +74,11 @@
       "description": "DIAGEO PLC",
       "assetClass": "STK",
       "position": 90,
-      "marketPrice": 20.4,
-      "marketValue": 1836,
+      "marketPrice": 20.21,
+      "marketValue": 1818.9,
       "currency": "GBP",
       "averagePrice": 16.958922222,
-      "unrealizedPnl": 309.697
+      "unrealizedPnl": 292.597
     },
     {
       "contractId": 871851368,
@@ -86,11 +86,11 @@
       "description": "SIGENERGY TECHNOLOGY CO LT-H",
       "assetClass": "STK",
       "position": 900,
-      "marketPrice": 62.7,
-      "marketValue": 56430,
+      "marketPrice": 56.85,
+      "marketValue": 51165,
       "currency": "HKD",
       "averagePrice": 123.567221711,
-      "unrealizedPnl": -54780.49954
+      "unrealizedPnl": -60045.49954
     },
     {
       "contractId": 674088730,
@@ -98,11 +98,11 @@
       "description": "UBTECH ROBOTICS CORP LTD-H",
       "assetClass": "STK",
       "position": 250,
-      "marketPrice": 59.1,
-      "marketValue": 14775,
+      "marketPrice": 62.75,
+      "marketValue": 15687.5,
       "currency": "HKD",
       "averagePrice": 80.6542362,
-      "unrealizedPnl": -5388.55905
+      "unrealizedPnl": -4476.05905
     },
     {
       "contractId": 514640214,
@@ -110,11 +110,11 @@
       "description": "ARCHER AVIATION INC-A",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 3.18,
-      "marketValue": 318,
+      "marketPrice": 3.14,
+      "marketValue": 314,
       "currency": "USD",
       "averagePrice": 4.4205394,
-      "unrealizedPnl": -124.05394
+      "unrealizedPnl": -128.05394
     },
     {
       "contractId": 470659032,
@@ -122,11 +122,11 @@
       "description": "ADVANCED FLOWER CAPITAL INC",
       "assetClass": "STK",
       "position": 14.2209,
-      "marketPrice": 3.32,
-      "marketValue": 47.21,
+      "marketPrice": 3.33,
+      "marketValue": 47.36,
       "currency": "USD",
       "averagePrice": 6.923734222,
-      "unrealizedPnl": -51.251734
+      "unrealizedPnl": -51.101732
     },
     {
       "contractId": 249963585,
@@ -134,11 +134,11 @@
       "description": "AGNC INVESTMENT CORP",
       "assetClass": "STK",
       "position": 3.85,
-      "marketPrice": 7.74,
-      "marketValue": 29.8,
+      "marketPrice": 7.63,
+      "marketValue": 29.38,
       "currency": "USD",
       "averagePrice": 10.177807792,
-      "unrealizedPnl": -9.38456
+      "unrealizedPnl": -9.804561
     },
     {
       "contractId": 333352480,
@@ -146,11 +146,11 @@
       "description": "ALTIMMUNE INC",
       "assetClass": "STK",
       "position": 200,
-      "marketPrice": 1.555,
-      "marketValue": 311,
+      "marketPrice": 1.415,
+      "marketValue": 283,
       "currency": "USD",
       "averagePrice": 3.9256199,
-      "unrealizedPnl": -474.12398
+      "unrealizedPnl": -502.12398
     },
     {
       "contractId": 31400554,
@@ -158,11 +158,11 @@
       "description": "ARES CAPITAL CORP",
       "assetClass": "STK",
       "position": 111.0533,
-      "marketPrice": 18.79,
-      "marketValue": 2086.69,
+      "marketPrice": 18.53,
+      "marketValue": 2057.82,
       "currency": "USD",
       "averagePrice": 21.981464819,
-      "unrealizedPnl": -354.424207
+      "unrealizedPnl": -383.294206
     },
     {
       "contractId": 44216351,
@@ -170,11 +170,11 @@
       "description": "B&amp;G FOODS INC",
       "assetClass": "STK",
       "position": 225.9698,
-      "marketPrice": 4.02,
-      "marketValue": 908.4,
+      "marketPrice": 3.84,
+      "marketValue": 867.72,
       "currency": "USD",
       "averagePrice": 4.245209156,
-      "unrealizedPnl": -50.889063
+      "unrealizedPnl": -91.569065
     },
     {
       "contractId": 776352706,
@@ -182,11 +182,11 @@
       "description": "WEBULL CORP",
       "assetClass": "STK",
       "position": 200,
-      "marketPrice": 3.81,
-      "marketValue": 762,
+      "marketPrice": 3.68,
+      "marketValue": 736,
       "currency": "USD",
       "averagePrice": 11.20704345,
-      "unrealizedPnl": -1479.40869
+      "unrealizedPnl": -1505.40869
     },
     {
       "contractId": 267748,
@@ -194,11 +194,11 @@
       "description": "COMCAST CORP-CLASS A",
       "assetClass": "STK",
       "position": 102.4852,
-      "marketPrice": 25.16,
-      "marketValue": 2578.53,
+      "marketPrice": 27.31,
+      "marketValue": 2798.87,
       "currency": "USD",
       "averagePrice": 24.785813181,
-      "unrealizedPnl": 38.35098
+      "unrealizedPnl": 258.69098
     },
     {
       "contractId": 696511292,
@@ -206,11 +206,11 @@
       "description": "DATAVAULT AI INC",
       "assetClass": "STK",
       "position": 500,
-      "marketPrice": 0.0236,
-      "marketValue": 11.8,
+      "marketPrice": 0.024,
+      "marketValue": 12,
       "currency": "USD",
       "averagePrice": 0.685302572,
-      "unrealizedPnl": -330.851286
+      "unrealizedPnl": -330.651286
     },
     {
       "contractId": 455592457,
@@ -218,11 +218,11 @@
       "description": "EOS ENERGY ENTERPRISES INC",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 1.58,
-      "marketValue": 158,
+      "marketPrice": 1.52,
+      "marketValue": 152,
       "currency": "USD",
       "averagePrice": 7.5405454,
-      "unrealizedPnl": -596.05454
+      "unrealizedPnl": -602.05454
     },
     {
       "contractId": 813722945,
@@ -230,11 +230,11 @@
       "description": "GEMINI SPACE STATION INC-A",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 1.54,
-      "marketValue": 154,
+      "marketPrice": 1.405,
+      "marketValue": 140.5,
       "currency": "USD",
       "averagePrice": 9.2805454,
-      "unrealizedPnl": -774.05454
+      "unrealizedPnl": -787.55454
     },
     {
       "contractId": 16692333,
@@ -242,11 +242,11 @@
       "description": "GOLAR LNG LTD",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 41.3,
-      "marketValue": 4130,
+      "marketPrice": 42.95,
+      "marketValue": 4295,
       "currency": "USD",
       "averagePrice": 48.55046578,
-      "unrealizedPnl": -725.046578
+      "unrealizedPnl": -560.046578
     },
     {
       "contractId": 136254442,
@@ -254,11 +254,11 @@
       "description": "GAMING AND LEISURE PROPERTIE",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 36.79,
-      "marketValue": 3679,
+      "marketPrice": 36.48,
+      "marketValue": 3648,
       "currency": "USD",
       "averagePrice": 41.72250197,
-      "unrealizedPnl": -493.250197
+      "unrealizedPnl": -524.250197
     },
     {
       "contractId": 208813719,
@@ -266,11 +266,11 @@
       "description": "ALPHABET INC-CL A",
       "assetClass": "STK",
       "position": 5.0194,
-      "marketPrice": 287.75,
-      "marketValue": 1444.33,
+      "marketPrice": 284.55,
+      "marketValue": 1428.27,
       "currency": "USD",
       "averagePrice": 149.738886919,
-      "unrealizedPnl": 692.730632
+      "unrealizedPnl": 676.670632
     },
     {
       "contractId": 677037673,
@@ -278,11 +278,11 @@
       "description": "ISHARES BITCOIN TRUST ETF",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 26.96,
-      "marketValue": 2696,
+      "marketPrice": 26.85,
+      "marketValue": 2685,
       "currency": "USD",
       "averagePrice": 42.65052282,
-      "unrealizedPnl": -1569.052282
+      "unrealizedPnl": -1580.052282
     },
     {
       "contractId": 496414757,
@@ -290,11 +290,11 @@
       "description": "INDIE SEMICONDUCTOR INC-A",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 1.57,
-      "marketValue": 157,
+      "marketPrice": 1.52,
+      "marketValue": 152,
       "currency": "USD",
       "averagePrice": 3.0505665,
-      "unrealizedPnl": -148.05665
+      "unrealizedPnl": -153.05665
     },
     {
       "contractId": 854083840,
@@ -302,11 +302,11 @@
       "description": "INFLEQTION INC",
       "assetClass": "STK",
       "position": 200,
-      "marketPrice": 9.05,
-      "marketValue": 1810,
+      "marketPrice": 8.86,
+      "marketValue": 1772,
       "currency": "USD",
       "averagePrice": 12.71032645,
-      "unrealizedPnl": -732.06529
+      "unrealizedPnl": -770.06529
     },
     {
       "contractId": 14765981,
@@ -314,11 +314,11 @@
       "description": "JETBLUE AIRWAYS CORP",
       "assetClass": "STK",
       "position": 200.4364,
-      "marketPrice": 3.58,
-      "marketValue": 717.56,
+      "marketPrice": 3.31,
+      "marketValue": 663.44,
       "currency": "USD",
       "averagePrice": 4.655168767,
-      "unrealizedPnl": -215.505268
+      "unrealizedPnl": -269.62527
     },
     {
       "contractId": 199169586,
@@ -326,11 +326,11 @@
       "description": "KRAFT HEINZ CO/THE",
       "assetClass": "STK",
       "position": 211.5119,
-      "marketPrice": 25.68,
-      "marketValue": 5431.63,
+      "marketPrice": 25.34,
+      "marketValue": 5359.71,
       "currency": "USD",
       "averagePrice": 24.578241678,
-      "unrealizedPnl": 233.039405
+      "unrealizedPnl": 161.119404
     },
     {
       "contractId": 8864,
@@ -338,11 +338,11 @@
       "description": "KIMBERLY-CLARK CORP",
       "assetClass": "STK",
       "position": 15.361,
-      "marketPrice": 109.4,
-      "marketValue": 1680.49,
+      "marketPrice": 108.21,
+      "marketValue": 1662.21,
       "currency": "USD",
       "averagePrice": 108.25,
-      "unrealizedPnl": 17.661751
+      "unrealizedPnl": -0.618248
     },
     {
       "contractId": 9240,
@@ -350,23 +350,23 @@
       "description": "LTC PROPERTIES INC",
       "assetClass": "STK",
       "position": 5.5418,
-      "marketPrice": 43.57,
-      "marketValue": 241.46,
+      "marketPrice": 42.9,
+      "marketValue": 237.74,
       "currency": "USD",
       "averagePrice": 33.614338302,
-      "unrealizedPnl": 55.176059
+      "unrealizedPnl": 51.456059
     },
     {
       "contractId": 74866700,
       "symbol": "LYB",
       "description": "LYONDELLBASELL INDU-CL A",
       "assetClass": "STK",
-      "position": 5.4849,
-      "marketPrice": 53.38,
-      "marketValue": 292.78,
+      "position": 5.5549,
+      "marketPrice": 53.04,
+      "marketValue": 294.63,
       "currency": "USD",
-      "averagePrice": 51.811921275,
-      "unrealizedPnl": 8.596794
+      "averagePrice": 51.839547067,
+      "unrealizedPnl": 6.666501
     },
     {
       "contractId": 46567665,
@@ -374,11 +374,11 @@
       "description": "MAIN STREET CAPITAL CORP",
       "assetClass": "STK",
       "position": 13.5323,
-      "marketPrice": 57.54,
-      "marketValue": 778.65,
+      "marketPrice": 56.67,
+      "marketValue": 766.88,
       "currency": "USD",
       "averagePrice": 42.153952543,
-      "unrealizedPnl": 208.21007
+      "unrealizedPnl": 196.440068
     },
     {
       "contractId": 585013481,
@@ -386,11 +386,11 @@
       "description": "ANNALY CAPITAL MANAGEMENT IN",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 17.24,
-      "marketValue": 1724,
+      "marketPrice": 17.07,
+      "marketValue": 1707,
       "currency": "USD",
       "averagePrice": 21.64037352,
-      "unrealizedPnl": -440.037352
+      "unrealizedPnl": -457.037352
     },
     {
       "contractId": 531212348,
@@ -398,11 +398,11 @@
       "description": "NU HOLDINGS LTD/CAYMAN ISL-A",
       "assetClass": "STK",
       "position": 104,
-      "marketPrice": 12.08,
-      "marketValue": 1256.32,
+      "marketPrice": 12.01,
+      "marketValue": 1249.04,
       "currency": "USD",
       "averagePrice": 12.829581337,
-      "unrealizedPnl": -77.956459
+      "unrealizedPnl": -85.236459
     },
     {
       "contractId": 4815747,
@@ -410,11 +410,11 @@
       "description": "NVIDIA CORP",
       "assetClass": "STK",
       "position": 3.0067,
-      "marketPrice": 130.87,
-      "marketValue": 393.49,
+      "marketPrice": 129.86,
+      "marketValue": 390.45,
       "currency": "USD",
       "averagePrice": 27.320808195,
-      "unrealizedPnl": 311.344525
+      "unrealizedPnl": 308.304526
     },
     {
       "contractId": 10672,
@@ -422,11 +422,11 @@
       "description": "REALTY INCOME CORP",
       "assetClass": "STK",
       "position": 100.3888,
-      "marketPrice": 59.83,
-      "marketValue": 6006.26,
+      "marketPrice": 59.26,
+      "marketValue": 5949.04,
       "currency": "USD",
       "averagePrice": 59.400483699,
-      "unrealizedPnl": 43.116722
+      "unrealizedPnl": -14.103278
     },
     {
       "contractId": 455415330,
@@ -434,23 +434,23 @@
       "description": "ONDAS INC",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 4.07,
-      "marketValue": 407,
+      "marketPrice": 3.95,
+      "marketValue": 395,
       "currency": "USD",
       "averagePrice": 12.2305125,
-      "unrealizedPnl": -816.05125
+      "unrealizedPnl": -828.05125
     },
     {
       "contractId": 11031,
       "symbol": "PFE",
       "description": "PFIZER INC",
       "assetClass": "STK",
-      "position": 114.2513,
-      "marketPrice": 28.92,
-      "marketValue": 3304.15,
+      "position": 115.6947,
+      "marketPrice": 28.73,
+      "marketValue": 3323.91,
       "currency": "USD",
-      "averagePrice": 26.273658348,
-      "unrealizedPnl": 302.350377
+      "averagePrice": 26.307162428,
+      "unrealizedPnl": 280.310735
     },
     {
       "contractId": 86635186,
@@ -458,11 +458,11 @@
       "description": "PENNANTPARK FLOATING RATE CA",
       "assetClass": "STK",
       "position": 19.9528,
-      "marketPrice": 6.35,
-      "marketValue": 126.7,
+      "marketPrice": 6.2,
+      "marketValue": 123.71,
       "currency": "USD",
       "averagePrice": 10.968051602,
-      "unrealizedPnl": -92.143339
+      "unrealizedPnl": -95.133339
     },
     {
       "contractId": 257944575,
@@ -470,11 +470,11 @@
       "description": "PARK HOTELS &amp; RESORTS INC",
       "assetClass": "STK",
       "position": 10.4137,
-      "marketPrice": 17.2,
-      "marketValue": 179.12,
+      "marketPrice": 17.37,
+      "marketValue": 180.89,
       "currency": "USD",
       "averagePrice": 11.048366863,
-      "unrealizedPnl": 64.065622
+      "unrealizedPnl": 65.835622
     },
     {
       "contractId": 518304339,
@@ -482,11 +482,11 @@
       "description": "SEVEN HILLS REALTY TRUST",
       "assetClass": "STK",
       "position": 18.0654,
-      "marketPrice": 6.15,
-      "marketValue": 111.1,
+      "marketPrice": 6.18,
+      "marketValue": 111.64,
       "currency": "USD",
       "averagePrice": 11.525087903,
-      "unrealizedPnl": -97.105323
+      "unrealizedPnl": -96.565322
     },
     {
       "contractId": 39039301,
@@ -494,11 +494,11 @@
       "description": "ISHARES SILVER TRUST",
       "assetClass": "STK",
       "position": 300,
-      "marketPrice": 40.89,
-      "marketValue": 12267,
+      "marketPrice": 40.72,
+      "marketValue": 12216,
       "currency": "USD",
       "averagePrice": 56.554862067,
-      "unrealizedPnl": -4699.45862
+      "unrealizedPnl": -4750.45862
     },
     {
       "contractId": 494162724,
@@ -506,11 +506,11 @@
       "description": "SOFI TECHNOLOGIES INC",
       "assetClass": "STK",
       "position": 3.2315,
-      "marketPrice": 12.69,
-      "marketValue": 41.01,
+      "marketPrice": 13.08,
+      "marketValue": 42.27,
       "currency": "USD",
       "averagePrice": 17.770915983,
-      "unrealizedPnl": -16.416715
+      "unrealizedPnl": -15.156715
     },
     {
       "contractId": 713926070,
@@ -518,11 +518,11 @@
       "description": "SUNRISE REALTY TRUST INC",
       "assetClass": "STK",
       "position": 4.8757,
-      "marketPrice": 6.78,
-      "marketValue": 33.06,
+      "marketPrice": 6.61,
+      "marketValue": 32.23,
       "currency": "USD",
       "averagePrice": 10.2484312,
-      "unrealizedPnl": -16.908276
+      "unrealizedPnl": -17.738276
     },
     {
       "contractId": 578561429,
@@ -530,11 +530,11 @@
       "description": "DIRX DLY TSLA BUL 2X ETF-AUI",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 8.84,
-      "marketValue": 884,
+      "marketPrice": 8.66,
+      "marketValue": 866,
       "currency": "USD",
       "averagePrice": 9.69044229,
-      "unrealizedPnl": -85.044229
+      "unrealizedPnl": -103.044229
     },
     {
       "contractId": 477167078,
@@ -542,11 +542,11 @@
       "description": "TUYA INC",
       "assetClass": "STK",
       "position": 212.9671,
-      "marketPrice": 1.45,
-      "marketValue": 308.8,
+      "marketPrice": 1.47,
+      "marketValue": 313.06,
       "currency": "USD",
       "averagePrice": 1.641518145,
-      "unrealizedPnl": -40.78936
+      "unrealizedPnl": -36.52936
     },
     {
       "contractId": 60581038,
@@ -554,11 +554,11 @@
       "description": "VALE SA-SP ADR",
       "assetClass": "STK",
       "position": 117.1299,
-      "marketPrice": 10.22,
-      "marketValue": 1197.07,
+      "marketPrice": 10.21,
+      "marketValue": 1195.9,
       "currency": "USD",
       "averagePrice": 12.954222483,
-      "unrealizedPnl": -320.256784
+      "unrealizedPnl": -321.426784
     },
     {
       "contractId": 292080616,
@@ -566,11 +566,11 @@
       "description": "VICI PROPERTIES INC",
       "assetClass": "STK",
       "position": 322.371,
-      "marketPrice": 24.47,
-      "marketValue": 7888.42,
+      "marketPrice": 24.27,
+      "marketValue": 7823.94,
       "currency": "USD",
       "averagePrice": 26.944844145,
-      "unrealizedPnl": -797.816351
+      "unrealizedPnl": -862.296352
     },
     {
       "contractId": 87741352,
@@ -578,11 +578,11 @@
       "description": "VOC ENERGY TRUST",
       "assetClass": "STK",
       "position": 136.7845,
-      "marketPrice": 2.89,
-      "marketValue": 395.31,
+      "marketPrice": 2.94,
+      "marketValue": 402.15,
       "currency": "USD",
       "averagePrice": 3.205400963,
-      "unrealizedPnl": -43.139169
+      "unrealizedPnl": -36.299167
     },
     {
       "contractId": 792307606,
@@ -590,11 +590,11 @@
       "description": "WALLBOX NV",
       "assetClass": "STK",
       "position": 5,
-      "marketPrice": 1.24,
-      "marketValue": 6.2,
+      "marketPrice": 1.225,
+      "marketValue": 6.13,
       "currency": "USD",
       "averagePrice": 27.9871,
-      "unrealizedPnl": -133.7355
+      "unrealizedPnl": -133.8055
     },
     {
       "contractId": 722705694,
@@ -602,11 +602,11 @@
       "description": "ZENATECH INC",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 0.519,
-      "marketValue": 51.9,
+      "marketPrice": 0.4501,
+      "marketValue": 45.01,
       "currency": "USD",
       "averagePrice": 2.3504869,
-      "unrealizedPnl": -183.14869
+      "unrealizedPnl": -190.03869
     },
     {
       "contractId": 495763832,
@@ -614,11 +614,11 @@
       "description": "ZETA GLOBAL HOLDINGS CORP-A",
       "assetClass": "STK",
       "position": 100,
-      "marketPrice": 33.54,
-      "marketValue": 3354,
+      "marketPrice": 35.13,
+      "marketValue": 3513,
       "currency": "USD",
       "averagePrice": 18.75057843,
-      "unrealizedPnl": 1478.942157
+      "unrealizedPnl": 1637.942157
     },
     {
       "contractId": 814194362,
@@ -626,11 +626,11 @@
       "description": "ACHR 21JAN28 3 C",
       "assetClass": "OPT",
       "position": 2,
-      "marketPrice": 1.2639,
-      "marketValue": 252.78,
+      "marketPrice": 1.211,
+      "marketValue": 242.2,
       "currency": "USD",
       "averagePrice": 4.3233947,
-      "unrealizedPnl": -611.89894
+      "unrealizedPnl": -622.47894
     },
     {
       "contractId": 814191544,
@@ -638,11 +638,11 @@
       "description": "AEO 21JAN28 5 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 15.0883,
-      "marketValue": 1508.83,
+      "marketPrice": 15.0309,
+      "marketValue": 1503.09,
       "currency": "USD",
       "averagePrice": 9.3104028,
-      "unrealizedPnl": 577.78972
+      "unrealizedPnl": 572.04972
     },
     {
       "contractId": 814214828,
@@ -650,11 +650,11 @@
       "description": "ASPI 21JAN28 5 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.6,
-      "marketValue": 60,
+      "marketPrice": 0.725,
+      "marketValue": 72.5,
       "currency": "USD",
       "averagePrice": 4.1805075,
-      "unrealizedPnl": -358.05075
+      "unrealizedPnl": -345.55075
     },
     {
       "contractId": 791486451,
@@ -662,11 +662,11 @@
       "description": "ASTS 15JAN27 55 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.1562,
-      "marketValue": 15.62,
+      "marketPrice": 0.1281,
+      "marketValue": 12.81,
       "currency": "USD",
       "averagePrice": 23.8504028,
-      "unrealizedPnl": -2369.42028
+      "unrealizedPnl": -2372.23028
     },
     {
       "contractId": 924931581,
@@ -674,11 +674,11 @@
       "description": "ASTS 21MAY27 35 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 5.2132,
-      "marketValue": 521.32,
+      "marketPrice": 5.3792,
+      "marketValue": 537.92,
       "currency": "USD",
       "averagePrice": 14.5604028,
-      "unrealizedPnl": -934.72028
+      "unrealizedPnl": -918.12028
     },
     {
       "contractId": 860150027,
@@ -686,11 +686,11 @@
       "description": "BABA 15DEC28 95 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 20.7893,
-      "marketValue": 2078.93,
+      "marketPrice": 21.4008,
+      "marketValue": 2140.08,
       "currency": "USD",
       "averagePrice": 43.6668947,
-      "unrealizedPnl": -2287.75947
+      "unrealizedPnl": -2226.60947
     },
     {
       "contractId": 923483047,
@@ -698,11 +698,11 @@
       "description": "BULL 19JAN29 5 C",
       "assetClass": "OPT",
       "position": 2,
-      "marketPrice": 1.3,
-      "marketValue": 260,
+      "marketPrice": 1.2,
+      "marketValue": 240,
       "currency": "USD",
       "averagePrice": 2.752053,
-      "unrealizedPnl": -290.4106
+      "unrealizedPnl": -310.4106
     },
     {
       "contractId": 899154289,
@@ -710,11 +710,11 @@
       "description": "EOSE 15JAN27 10 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.0003,
-      "marketValue": 0.03,
+      "marketPrice": 0.0021,
+      "marketValue": 0.21,
       "currency": "USD",
       "averagePrice": 5.5105125,
-      "unrealizedPnl": -551.02125
+      "unrealizedPnl": -550.84125
     },
     {
       "contractId": 887857160,
@@ -722,11 +722,11 @@
       "description": "F 15JAN27 14 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.055,
-      "marketValue": 5.5,
+      "marketPrice": 0.04,
+      "marketValue": 4,
       "currency": "USD",
       "averagePrice": 1.2404028,
-      "unrealizedPnl": -118.54028
+      "unrealizedPnl": -120.04028
     },
     {
       "contractId": 728893425,
@@ -734,11 +734,11 @@
       "description": "HIMS 15JAN27 25 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.06,
-      "marketValue": 6,
+      "marketPrice": 0.0552,
+      "marketValue": 5.52,
       "currency": "USD",
       "averagePrice": 10.7768947,
-      "unrealizedPnl": -1071.68947
+      "unrealizedPnl": -1072.16947
     },
     {
       "contractId": 853494667,
@@ -746,11 +746,11 @@
       "description": "HIMS 17DEC27 13 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 5.3,
-      "marketValue": 530,
+      "marketPrice": 5.0539,
+      "marketValue": 505.39,
       "currency": "USD",
       "averagePrice": 9.8704028,
-      "unrealizedPnl": -457.04028
+      "unrealizedPnl": -481.65028
     },
     {
       "contractId": 836878169,
@@ -758,11 +758,11 @@
       "description": "IBIT 15JAN27 16 P",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.25,
-      "marketValue": 25,
+      "marketPrice": 0.225,
+      "marketValue": 22.5,
       "currency": "USD",
       "averagePrice": 0.290113,
-      "unrealizedPnl": -4.0113
+      "unrealizedPnl": -6.5113
     },
     {
       "contractId": 923542844,
@@ -770,11 +770,11 @@
       "description": "IREN 19JAN29 10 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 8.5,
-      "marketValue": 850,
+      "marketPrice": 8.9947,
+      "marketValue": 899.47,
       "currency": "USD",
       "averagePrice": 16.995473,
-      "unrealizedPnl": -849.5473
+      "unrealizedPnl": -800.0773
     },
     {
       "contractId": 912754036,
@@ -782,11 +782,11 @@
       "description": "ISRG 16APR27 430 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 36.7815,
-      "marketValue": 3678.15,
+      "marketPrice": 39.0387,
+      "marketValue": 3903.87,
       "currency": "USD",
       "averagePrice": 52.2023006,
-      "unrealizedPnl": -1542.08006
+      "unrealizedPnl": -1316.36006
     },
     {
       "contractId": 728881506,
@@ -794,11 +794,11 @@
       "description": "JD 15JAN27 20 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 5.9501,
-      "marketValue": 595.01,
+      "marketPrice": 6.1448,
+      "marketValue": 614.48,
       "currency": "USD",
       "averagePrice": 10.110166,
-      "unrealizedPnl": -416.0066
+      "unrealizedPnl": -396.5366
     },
     {
       "contractId": 776859393,
@@ -806,11 +806,11 @@
       "description": "KOS 15JAN27 2.5 C",
       "assetClass": "OPT",
       "position": 2,
-      "marketPrice": 0.0204,
-      "marketValue": 4.08,
+      "marketPrice": 0.0211,
+      "marketValue": 4.22,
       "currency": "USD",
       "averagePrice": 0.7270075,
-      "unrealizedPnl": -141.3215
+      "unrealizedPnl": -141.1815
     },
     {
       "contractId": 923558929,
@@ -818,11 +818,11 @@
       "description": "NKE 19JAN29 25 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 12.8984,
-      "marketValue": 1289.84,
+      "marketPrice": 13.2934,
+      "marketValue": 1329.34,
       "currency": "USD",
       "averagePrice": 14.6068947,
-      "unrealizedPnl": -170.84947
+      "unrealizedPnl": -131.34947
     },
     {
       "contractId": 827010641,
@@ -830,11 +830,11 @@
       "description": "NU 18DEC26 15 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.0166,
-      "marketValue": 1.66,
+      "marketPrice": 0.015,
+      "marketValue": 1.5,
       "currency": "USD",
       "averagePrice": 2.3905045,
-      "unrealizedPnl": -237.39045
+      "unrealizedPnl": -237.55045
     },
     {
       "contractId": 942243657,
@@ -842,11 +842,11 @@
       "description": "NVDA 24DEC26 135 P",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 10.474,
-      "marketValue": 1047.4,
+      "marketPrice": 10.9986,
+      "marketValue": 1099.86,
       "currency": "USD",
       "averagePrice": 2.940363,
-      "unrealizedPnl": 753.3637
+      "unrealizedPnl": 805.8237
     },
     {
       "contractId": 877391748,
@@ -854,11 +854,11 @@
       "description": "OWL 19FEB27 5 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 4.3143,
-      "marketValue": 431.43,
+      "marketPrice": 4.3169,
+      "marketValue": 431.69,
       "currency": "USD",
       "averagePrice": 4.0023006,
-      "unrealizedPnl": 31.19994
+      "unrealizedPnl": 31.45994
     },
     {
       "contractId": 913933542,
@@ -866,11 +866,11 @@
       "description": "PURR 21JAN28 5 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 3.6721,
-      "marketValue": 367.21,
+      "marketPrice": 3.7517,
+      "marketValue": 375.17,
       "currency": "USD",
       "averagePrice": 7.9523006,
-      "unrealizedPnl": -428.02006
+      "unrealizedPnl": -420.06006
     },
     {
       "contractId": 844382583,
@@ -878,11 +878,11 @@
       "description": "PYPL 15DEC28 45 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 19.9563,
-      "marketValue": 1995.63,
+      "marketPrice": 18.9863,
+      "marketValue": 1898.63,
       "currency": "USD",
       "averagePrice": 18.1268947,
-      "unrealizedPnl": 182.94053
+      "unrealizedPnl": 85.94053
     },
     {
       "contractId": 943284119,
@@ -890,11 +890,11 @@
       "description": "SPXW 11DEC26 6990 P",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 15.5243,
-      "marketValue": 1552.43,
+      "marketPrice": 8.0812,
+      "marketValue": 808.12,
       "currency": "USD",
       "averagePrice": 19.0160528,
-      "unrealizedPnl": -349.17528
+      "unrealizedPnl": -1093.48528
     },
     {
       "contractId": 944566955,
@@ -902,11 +902,11 @@
       "description": "TSLL 31DEC26 12.5 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.1064,
-      "marketValue": 10.64,
+      "marketPrice": 0.0859,
+      "marketValue": 8.59,
       "currency": "USD",
       "averagePrice": 0.385473,
-      "unrealizedPnl": -27.9073
+      "unrealizedPnl": -29.9573
     },
     {
       "contractId": 838076819,
@@ -914,11 +914,11 @@
       "description": "TSLL 15JAN27 12 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.2407,
-      "marketValue": 24.07,
+      "marketPrice": 0.17,
+      "marketValue": 17,
       "currency": "USD",
       "averagePrice": 4.9105075,
-      "unrealizedPnl": -466.98075
+      "unrealizedPnl": -474.05075
     },
     {
       "contractId": 814400761,
@@ -926,11 +926,11 @@
       "description": "VERI 15JAN27 2.5 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.0002,
-      "marketValue": 0.02,
+      "marketPrice": 0.0005,
+      "marketValue": 0.05,
       "currency": "USD",
       "averagePrice": 3.040141,
-      "unrealizedPnl": -303.9941
+      "unrealizedPnl": -303.9641
     },
     {
       "contractId": 814414105,
@@ -938,11 +938,11 @@
       "description": "ZENA 21JAN28 2.5 C",
       "assetClass": "OPT",
       "position": 1,
-      "marketPrice": 0.075,
-      "marketValue": 7.5,
+      "marketPrice": 0.1213,
+      "marketValue": 12.13,
       "currency": "USD",
       "averagePrice": 2.6724875,
-      "unrealizedPnl": -259.74875
+      "unrealizedPnl": -255.11875
     },
     {
       "contractId": 4725951,
@@ -950,11 +950,11 @@
       "description": "AMERICAN EAGLE OUTFITTERS",
       "assetClass": "STK",
       "position": -92.0777,
-      "marketPrice": 20.07,
-      "marketValue": -1848,
+      "marketPrice": 20.01,
+      "marketValue": -1842.47,
       "currency": "USD",
       "averagePrice": 16.739319053,
-      "unrealizedPnl": -306.682002
+      "unrealizedPnl": -301.152002
     },
     {
       "contractId": 936390854,
@@ -962,11 +962,11 @@
       "description": "WKL 15JAN27 82 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.56,
-      "marketValue": -56,
+      "marketPrice": 0.47,
+      "marketValue": -47,
       "currency": "EUR",
       "averagePrice": 0.6564,
-      "unrealizedPnl": 9.64
+      "unrealizedPnl": 18.64
     },
     {
       "contractId": 803424640,
@@ -974,11 +974,11 @@
       "description": "BATS 15JAN27 42 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.2525,
-      "marketValue": -252.5,
+      "marketPrice": 0.24,
+      "marketValue": -240,
       "currency": "GBP",
       "averagePrice": 0.3436,
-      "unrealizedPnl": 91.1
+      "unrealizedPnl": 103.6
     },
     {
       "contractId": 772417859,
@@ -986,11 +986,11 @@
       "description": "DGE 21MAY27 18 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.505,
-      "marketValue": -505,
+      "marketPrice": 0.5375,
+      "marketValue": -537.5,
       "currency": "GBP",
       "averagePrice": 1.5186,
-      "unrealizedPnl": 1013.6
+      "unrealizedPnl": 981.1
     },
     {
       "contractId": 908960847,
@@ -998,11 +998,11 @@
       "description": "9880 30DEC26 72.5 C",
       "assetClass": "OPT",
       "position": -5,
-      "marketPrice": 0.89,
-      "marketValue": -222.5,
+      "marketPrice": 1.58,
+      "marketValue": -395,
       "currency": "HKD",
       "averagePrice": 0.978,
-      "unrealizedPnl": 22
+      "unrealizedPnl": -150.5
     },
     {
       "contractId": 814195129,
@@ -1010,11 +1010,11 @@
       "description": "ACHR 21JAN28 4 P",
       "assetClass": "OPT",
       "position": -2,
-      "marketPrice": 1.5529,
-      "marketValue": -310.58,
+      "marketPrice": 1.571,
+      "marketValue": -314.2,
       "currency": "USD",
       "averagePrice": 0.91655345,
-      "unrealizedPnl": -127.26931
+      "unrealizedPnl": -130.88931
     },
     {
       "contractId": 814193957,
@@ -1022,11 +1022,11 @@
       "description": "ACHR 21JAN28 10 C",
       "assetClass": "OPT",
       "position": -2,
-      "marketPrice": 0.3201,
-      "marketValue": -64.02,
+      "marketPrice": 0.295,
+      "marketValue": -59,
       "currency": "USD",
       "averagePrice": 0.285821025,
-      "unrealizedPnl": -6.855795
+      "unrealizedPnl": -1.835795
     },
     {
       "contractId": 949477587,
@@ -1034,11 +1034,11 @@
       "description": "AEO 08JAN27 18.5 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.5128,
-      "marketValue": -51.28,
+      "marketPrice": 0.515,
+      "marketValue": -51.5,
       "currency": "USD",
       "averagePrice": 0.50476649,
-      "unrealizedPnl": -0.803351
+      "unrealizedPnl": -1.023351
     },
     {
       "contractId": 728819664,
@@ -1046,11 +1046,11 @@
       "description": "AEO 15JAN27 22 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.5851,
-      "marketValue": -58.51,
+      "marketPrice": 0.5302,
+      "marketValue": -53.02,
       "currency": "USD",
       "averagePrice": 1.53956527,
-      "unrealizedPnl": 95.446527
+      "unrealizedPnl": 100.936527
     },
     {
       "contractId": 728821499,
@@ -1070,11 +1070,11 @@
       "description": "AGNC 24DEC26 8.5 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.76,
-      "marketValue": -76,
+      "marketPrice": 0.889,
+      "marketValue": -88.9,
       "currency": "USD",
       "averagePrice": 0.53451588,
-      "unrealizedPnl": -22.548412
+      "unrealizedPnl": -35.448412
     },
     {
       "contractId": 912414710,
@@ -1082,11 +1082,11 @@
       "description": "ARE 16APR27 47.5 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 10.5197,
-      "marketValue": -1051.97,
+      "marketPrice": 10.5348,
+      "marketValue": -1053.48,
       "currency": "USD",
       "averagePrice": 6.95945362,
-      "unrealizedPnl": -356.024638
+      "unrealizedPnl": -357.534638
     },
     {
       "contractId": 951790464,
@@ -1094,11 +1094,11 @@
       "description": "ASST 22JAN27 8 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.6393,
-      "marketValue": -63.93,
+      "marketPrice": 0.7286,
+      "marketValue": -72.86,
       "currency": "USD",
       "averagePrice": 0.72983196,
-      "unrealizedPnl": 9.053196
+      "unrealizedPnl": 0.123196
     },
     {
       "contractId": 942076821,
@@ -1106,11 +1106,11 @@
       "description": "ASTS 24DEC26 27 C",
       "assetClass": "OPT",
       "position": -2,
-      "marketPrice": 2.5702,
-      "marketValue": -514.04,
+      "marketPrice": 2.531,
+      "marketValue": -506.2,
       "currency": "USD",
       "averagePrice": 4.84327124,
-      "unrealizedPnl": 454.614248
+      "unrealizedPnl": 462.454248
     },
     {
       "contractId": 903988016,
@@ -1118,11 +1118,11 @@
       "description": "ASTS 15DEC28 85 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 60.8669,
-      "marketValue": -6086.69,
+      "marketPrice": 60.5267,
+      "marketValue": -6052.67,
       "currency": "USD",
       "averagePrice": 57.69333838,
-      "unrealizedPnl": -317.356162
+      "unrealizedPnl": -283.336162
     },
     {
       "contractId": 923454798,
@@ -1130,11 +1130,11 @@
       "description": "ASTS 19JAN29 50 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 29.9359,
-      "marketValue": -2993.59,
+      "marketPrice": 30.3945,
+      "marketValue": -3039.45,
       "currency": "USD",
       "averagePrice": 21.94407483,
-      "unrealizedPnl": -799.182517
+      "unrealizedPnl": -845.042517
     },
     {
       "contractId": 951785224,
@@ -1142,11 +1142,11 @@
       "description": "BABA 22JAN27 100 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 1.3024,
-      "marketValue": -130.24,
+      "marketPrice": 1.295,
+      "marketValue": -129.5,
       "currency": "USD",
       "averagePrice": 1.3347494,
-      "unrealizedPnl": 3.23494
+      "unrealizedPnl": 3.97494
     },
     {
       "contractId": 860146923,
@@ -1154,11 +1154,11 @@
       "description": "BABA 16JUN28 140 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 55.7683,
-      "marketValue": -5576.83,
+      "marketPrice": 55.1944,
+      "marketValue": -5519.44,
       "currency": "USD",
       "averagePrice": 45.91203865,
-      "unrealizedPnl": -985.626135
+      "unrealizedPnl": -928.236135
     },
     {
       "contractId": 860151542,
@@ -1166,11 +1166,11 @@
       "description": "BABA 15DEC28 95 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 22.841,
-      "marketValue": -2284.1,
+      "marketPrice": 22.8322,
+      "marketValue": -2283.22,
       "currency": "USD",
       "averagePrice": 15.05276216,
-      "unrealizedPnl": -778.823784
+      "unrealizedPnl": -777.943784
     },
     {
       "contractId": 924958123,
@@ -1178,11 +1178,11 @@
       "description": "BGS 21MAY27 5 C",
       "assetClass": "OPT",
       "position": -2,
-      "marketPrice": 0.25,
-      "marketValue": -50,
+      "marketPrice": 0.2001,
+      "marketValue": -40.02,
       "currency": "USD",
       "averagePrice": 0.18394569,
-      "unrealizedPnl": -13.210862
+      "unrealizedPnl": -3.230862
     },
     {
       "contractId": 942078321,
@@ -1190,11 +1190,11 @@
       "description": "CAG 24DEC26 13.5 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.1919,
-      "marketValue": -19.19,
+      "marketPrice": 0.1753,
+      "marketValue": -17.53,
       "currency": "USD",
       "averagePrice": 0.25019425,
-      "unrealizedPnl": 5.829425
+      "unrealizedPnl": 7.489425
     },
     {
       "contractId": 843590728,
@@ -1202,11 +1202,11 @@
       "description": "CMCSA 18DEC26 22.5 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.1015,
-      "marketValue": -10.15,
+      "marketPrice": 0.0128,
+      "marketValue": -1.28,
       "currency": "USD",
       "averagePrice": 0.29476061,
-      "unrealizedPnl": 19.326061
+      "unrealizedPnl": 28.196061
     },
     {
       "contractId": 843590321,
@@ -1214,11 +1214,11 @@
       "description": "CMCSA 18DEC26 25 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.7508,
-      "marketValue": -75.08,
+      "marketPrice": 2.38,
+      "marketValue": -238,
       "currency": "USD",
       "averagePrice": 0.19966267,
-      "unrealizedPnl": -55.113733
+      "unrealizedPnl": -218.033733
     },
     {
       "contractId": 940338853,
@@ -1226,11 +1226,11 @@
       "description": "ENPH 17DEC27 25 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 7.9852,
-      "marketValue": -798.52,
+      "marketPrice": 8.0799,
+      "marketValue": -807.99,
       "currency": "USD",
       "averagePrice": 6.63946021,
-      "unrealizedPnl": -134.573979
+      "unrealizedPnl": -144.043979
     },
     {
       "contractId": 923488636,
@@ -1238,11 +1238,11 @@
       "description": "ENPH 19JAN29 20 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 7.1044,
-      "marketValue": -710.44,
+      "marketPrice": 7.0249,
+      "marketValue": -702.49,
       "currency": "USD",
       "averagePrice": 6.39946515,
-      "unrealizedPnl": -70.493485
+      "unrealizedPnl": -62.543485
     },
     {
       "contractId": 904744358,
@@ -1250,11 +1250,11 @@
       "description": "EOSE 15SEP28 7 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 5.6105,
-      "marketValue": -561.05,
+      "marketPrice": 5.6459,
+      "marketValue": -564.59,
       "currency": "USD",
       "averagePrice": 5.68958198,
-      "unrealizedPnl": 7.908198
+      "unrealizedPnl": 4.368198
     },
     {
       "contractId": 865360732,
@@ -1262,11 +1262,11 @@
       "description": "EWZ 19MAR27 28 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.94,
-      "marketValue": -94,
+      "marketPrice": 1.055,
+      "marketValue": -105.5,
       "currency": "USD",
       "averagePrice": 1.26450084,
-      "unrealizedPnl": 32.450084
+      "unrealizedPnl": 20.950084
     },
     {
       "contractId": 949518962,
@@ -1274,11 +1274,11 @@
       "description": "F 08JAN27 13 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.165,
-      "marketValue": -16.5,
+      "marketPrice": 0.1,
+      "marketValue": -10,
       "currency": "USD",
       "averagePrice": 0.18452309,
-      "unrealizedPnl": 1.952309
+      "unrealizedPnl": 8.452309
     },
     {
       "contractId": 778867468,
@@ -1286,11 +1286,11 @@
       "description": "GLNG 17DEC27 40 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 4.6,
-      "marketValue": -460,
+      "marketPrice": 4.1445,
+      "marketValue": -414.45,
       "currency": "USD",
       "averagePrice": 4.27761123,
-      "unrealizedPnl": -32.238877
+      "unrealizedPnl": 13.311123
     },
     {
       "contractId": 944513108,
@@ -1298,11 +1298,11 @@
       "description": "HIMS 31DEC26 16 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 2.189,
-      "marketValue": -218.9,
+      "marketPrice": 2.3036,
+      "marketValue": -230.36,
       "currency": "USD",
       "averagePrice": 1.01450599,
-      "unrealizedPnl": -117.449401
+      "unrealizedPnl": -128.909401
     },
     {
       "contractId": 949544790,
@@ -1310,11 +1310,11 @@
       "description": "HIMS 08JAN27 22 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.091,
-      "marketValue": -9.1,
+      "marketPrice": 0.0992,
+      "marketValue": -9.92,
       "currency": "USD",
       "averagePrice": 0.17241329,
-      "unrealizedPnl": 8.141329
+      "unrealizedPnl": 7.321329
     },
     {
       "contractId": 875337521,
@@ -1322,11 +1322,11 @@
       "description": "HIMS 15JAN27 23 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.0952,
-      "marketValue": -9.52,
+      "marketPrice": 0.0857,
+      "marketValue": -8.57,
       "currency": "USD",
       "averagePrice": 0.29963061,
-      "unrealizedPnl": 20.443061
+      "unrealizedPnl": 21.393061
     },
     {
       "contractId": 950225737,
@@ -1334,11 +1334,11 @@
       "description": "IBIT 08JAN27 20 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.46,
-      "marketValue": -46,
+      "marketPrice": 0.415,
+      "marketValue": -41.5,
       "currency": "USD",
       "averagePrice": 0.52987588,
-      "unrealizedPnl": 6.987588
+      "unrealizedPnl": 11.487588
     },
     {
       "contractId": 836878417,
@@ -1346,11 +1346,11 @@
       "description": "IBIT 15JAN27 22 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.915,
-      "marketValue": -91.5,
+      "marketPrice": 0.84,
+      "marketValue": -84,
       "currency": "USD",
       "averagePrice": 0.76987093,
-      "unrealizedPnl": -14.512907
+      "unrealizedPnl": -7.012907
     },
     {
       "contractId": 752176212,
@@ -1358,11 +1358,11 @@
       "description": "INDI 15JAN27 5.5 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.0006,
-      "marketValue": -0.06,
+      "marketPrice": 0.0028,
+      "marketValue": -0.28,
       "currency": "USD",
       "averagePrice": 0.3799876,
-      "unrealizedPnl": 37.93876
+      "unrealizedPnl": 37.71876
     },
     {
       "contractId": 942722713,
@@ -1370,11 +1370,11 @@
       "description": "INFQ 24DEC26 13 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.102,
-      "marketValue": -10.2,
+      "marketPrice": 0.0842,
+      "marketValue": -8.42,
       "currency": "USD",
       "averagePrice": 0.33962979,
-      "unrealizedPnl": 23.762979
+      "unrealizedPnl": 25.542979
     },
     {
       "contractId": 841448595,
@@ -1382,11 +1382,11 @@
       "description": "INFQ 15JAN27 12.5 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.3,
-      "marketValue": -30,
+      "marketPrice": 0.303,
+      "marketValue": -30.3,
       "currency": "USD",
       "averagePrice": 0.15044631,
-      "unrealizedPnl": -14.955369
+      "unrealizedPnl": -15.255369
     },
     {
       "contractId": 944532546,
@@ -1394,11 +1394,11 @@
       "description": "IREN 31DEC26 21 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.219,
-      "marketValue": -21.9,
+      "marketPrice": 0.165,
+      "marketValue": -16.5,
       "currency": "USD",
       "averagePrice": 1.1523231,
-      "unrealizedPnl": 93.33231
+      "unrealizedPnl": 98.73231
     },
     {
       "contractId": 914612984,
@@ -1406,11 +1406,11 @@
       "description": "IREN 19MAR27 40 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 26.8163,
-      "marketValue": -2681.63,
+      "marketPrice": 26.7088,
+      "marketValue": -2670.88,
       "currency": "USD",
       "averagePrice": 22.23913885,
-      "unrealizedPnl": -457.716115
+      "unrealizedPnl": -446.966115
     },
     {
       "contractId": 923544299,
@@ -1418,11 +1418,11 @@
       "description": "IREN 19JAN29 10 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 4.7229,
-      "marketValue": -472.29,
+      "marketPrice": 4.7255,
+      "marketValue": -472.55,
       "currency": "USD",
       "averagePrice": 3.14446211,
-      "unrealizedPnl": -157.843789
+      "unrealizedPnl": -158.103789
     },
     {
       "contractId": 897942323,
@@ -1430,11 +1430,11 @@
       "description": "ISRG 19FEB27 430 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 26.0169,
-      "marketValue": -2601.69,
+      "marketPrice": 28.5815,
+      "marketValue": -2858.15,
       "currency": "USD",
       "averagePrice": 43.1568103,
-      "unrealizedPnl": 1713.99103
+      "unrealizedPnl": 1457.53103
     },
     {
       "contractId": 874328503,
@@ -1442,11 +1442,11 @@
       "description": "JBLU 18DEC26 5 C",
       "assetClass": "OPT",
       "position": -2,
-      "marketPrice": 0.01,
-      "marketValue": -2,
+      "marketPrice": 0.0148,
+      "marketValue": -2.96,
       "currency": "USD",
       "averagePrice": 0.080505145,
-      "unrealizedPnl": 14.101029
+      "unrealizedPnl": 13.141029
     },
     {
       "contractId": 879008488,
@@ -1454,11 +1454,11 @@
       "description": "JD 15JAN27 29 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.2457,
-      "marketValue": -24.57,
+      "marketPrice": 0.2653,
+      "marketValue": -26.53,
       "currency": "USD",
       "averagePrice": 0.28216103,
-      "unrealizedPnl": 3.646103
+      "unrealizedPnl": 1.686103
     },
     {
       "contractId": 861566703,
@@ -1466,11 +1466,11 @@
       "description": "KHC 17JUN27 25 C",
       "assetClass": "OPT",
       "position": -2,
-      "marketPrice": 2.4674,
-      "marketValue": -493.48,
+      "marketPrice": 2.4543,
+      "marketValue": -490.86,
       "currency": "USD",
       "averagePrice": 2.61301033,
-      "unrealizedPnl": 29.122066
+      "unrealizedPnl": 31.742066
     },
     {
       "contractId": 728884549,
@@ -1478,11 +1478,11 @@
       "description": "KOS 15JAN27 2 P",
       "assetClass": "OPT",
       "position": -2,
-      "marketPrice": 0.4393,
-      "marketValue": -87.86,
+      "marketPrice": 0.4226,
+      "marketValue": -84.52,
       "currency": "USD",
       "averagePrice": 0.26295404,
-      "unrealizedPnl": -35.269192
+      "unrealizedPnl": -31.929192
     },
     {
       "contractId": 944552887,
@@ -1490,11 +1490,11 @@
       "description": "NKE 31DEC26 40 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.345,
-      "marketValue": -34.5,
+      "marketPrice": 0.32,
+      "marketValue": -32,
       "currency": "USD",
       "averagePrice": 0.20959267,
-      "unrealizedPnl": -13.540733
+      "unrealizedPnl": -11.040733
     },
     {
       "contractId": 836190513,
@@ -1502,11 +1502,11 @@
       "description": "NKE 17JUN27 35 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 4.4119,
-      "marketValue": -441.19,
+      "marketPrice": 4.0606,
+      "marketValue": -406.06,
       "currency": "USD",
       "averagePrice": 5.38299427,
-      "unrealizedPnl": 97.109427
+      "unrealizedPnl": 132.239427
     },
     {
       "contractId": 883293067,
@@ -1514,11 +1514,11 @@
       "description": "NU 15JAN27 11 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.32,
-      "marketValue": -32,
+      "marketPrice": 0.31,
+      "marketValue": -31,
       "currency": "USD",
       "averagePrice": 0.56451526,
-      "unrealizedPnl": 24.451526
+      "unrealizedPnl": 25.451526
     },
     {
       "contractId": 883292316,
@@ -1526,11 +1526,11 @@
       "description": "NU 15JAN27 14 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.18,
-      "marketValue": -18,
+      "marketPrice": 0.175,
+      "marketValue": -17.5,
       "currency": "USD",
       "averagePrice": 0.18432309,
-      "unrealizedPnl": 0.432309
+      "unrealizedPnl": 0.932309
     },
     {
       "contractId": 942243790,
@@ -1538,11 +1538,11 @@
       "description": "NVDA 24DEC26 145 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 17.2272,
-      "marketValue": -1722.72,
+      "marketPrice": 17.866,
+      "marketValue": -1786.6,
       "currency": "USD",
       "averagePrice": 4.83953709,
-      "unrealizedPnl": -1238.766291
+      "unrealizedPnl": -1302.646291
     },
     {
       "contractId": 826999667,
@@ -1550,11 +1550,11 @@
       "description": "O 18DEC26 60 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.725,
-      "marketValue": -72.5,
+      "marketPrice": 0.5,
+      "marketValue": -50,
       "currency": "USD",
       "averagePrice": 0.19971407,
-      "unrealizedPnl": -52.528593
+      "unrealizedPnl": -30.028593
     },
     {
       "contractId": 877389809,
@@ -1562,11 +1562,11 @@
       "description": "OWL 18DEC26 11 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.0252,
-      "marketValue": -2.52,
+      "marketPrice": 0.057,
+      "marketValue": -5.7,
       "currency": "USD",
       "averagePrice": 0.21963226,
-      "unrealizedPnl": 19.443226
+      "unrealizedPnl": 16.263226
     },
     {
       "contractId": 877391842,
@@ -1574,11 +1574,11 @@
       "description": "OWL 19FEB27 12 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 3.0015,
-      "marketValue": -300.15,
+      "marketPrice": 2.9705,
+      "marketValue": -297.05,
       "currency": "USD",
       "averagePrice": 3.30939121,
-      "unrealizedPnl": 30.789121
+      "unrealizedPnl": 33.889121
     },
     {
       "contractId": 895567809,
@@ -1586,11 +1586,11 @@
       "description": "PFE 19MAR27 29 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 1.56,
-      "marketValue": -156,
+      "marketPrice": 1.47,
+      "marketValue": -147,
       "currency": "USD",
       "averagePrice": 2.60954323,
-      "unrealizedPnl": 104.954323
+      "unrealizedPnl": 113.954323
     },
     {
       "contractId": 913933480,
@@ -1598,11 +1598,11 @@
       "description": "PURR 21JAN28 12 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 1.7152,
-      "marketValue": -171.52,
+      "marketPrice": 1.6439,
+      "marketValue": -164.39,
       "currency": "USD",
       "averagePrice": 2.03015758,
-      "unrealizedPnl": 31.495758
+      "unrealizedPnl": 38.625758
     },
     {
       "contractId": 728943458,
@@ -1610,11 +1610,11 @@
       "description": "PYPL 15JAN27 60 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 1.565,
-      "marketValue": -156.5,
+      "marketPrice": 1.27,
+      "marketValue": -127,
       "currency": "USD",
       "averagePrice": 0.72215196,
-      "unrealizedPnl": -84.284804
+      "unrealizedPnl": -54.784804
     },
     {
       "contractId": 858349810,
@@ -1622,11 +1622,11 @@
       "description": "PYPL 19MAR27 52.5 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 2.0372,
-      "marketValue": -203.72,
+      "marketPrice": 2.0805,
+      "marketValue": -208.05,
       "currency": "USD",
       "averagePrice": 4.35298258,
-      "unrealizedPnl": 231.578258
+      "unrealizedPnl": 227.248258
     },
     {
       "contractId": 844383906,
@@ -1634,11 +1634,11 @@
       "description": "PYPL 15DEC28 45 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 3.5547,
-      "marketValue": -355.47,
+      "marketPrice": 3.6012,
+      "marketValue": -360.12,
       "currency": "USD",
       "averagePrice": 5.93295004,
-      "unrealizedPnl": 237.825004
+      "unrealizedPnl": 233.175004
     },
     {
       "contractId": 835967931,
@@ -1646,11 +1646,11 @@
       "description": "SLV 21JAN28 68 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 28.0415,
-      "marketValue": -2804.15,
+      "marketPrice": 28.1499,
+      "marketValue": -2814.99,
       "currency": "USD",
       "averagePrice": 18.0729876,
-      "unrealizedPnl": -996.85124
+      "unrealizedPnl": -1007.69124
     },
     {
       "contractId": 861120090,
@@ -1658,11 +1658,11 @@
       "description": "SLV 16JUN28 58 C",
       "assetClass": "OPT",
       "position": -3,
-      "marketPrice": 5.0941,
-      "marketValue": -1528.23,
+      "marketPrice": 5.025,
+      "marketValue": -1507.5,
       "currency": "USD",
       "averagePrice": 4.69793018,
-      "unrealizedPnl": -118.850946
+      "unrealizedPnl": -98.120946
     },
     {
       "contractId": 942258268,
@@ -1670,11 +1670,11 @@
       "description": "SOFI 24DEC26 15.5 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 2.8241,
-      "marketValue": -282.41,
+      "marketPrice": 2.4326,
+      "marketValue": -243.26,
       "currency": "USD",
       "averagePrice": 0.57451505,
-      "unrealizedPnl": -224.958495
+      "unrealizedPnl": -185.808495
     },
     {
       "contractId": 937436468,
@@ -1682,11 +1682,11 @@
       "description": "SPXW 11DEC26 7000 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 16.6315,
-      "marketValue": -1663.15,
+      "marketPrice": 8.7577,
+      "marketValue": -875.77,
       "currency": "USD",
       "averagePrice": 20.2839472,
-      "unrealizedPnl": 365.24472
+      "unrealizedPnl": 1152.62472
     },
     {
       "contractId": 728976044,
@@ -1694,11 +1694,11 @@
       "description": "TEM 15JAN27 45 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.85,
-      "marketValue": -85,
+      "marketPrice": 0.76,
+      "marketValue": -76,
       "currency": "USD",
       "averagePrice": 10.1029796,
-      "unrealizedPnl": 925.29796
+      "unrealizedPnl": 934.29796
     },
     {
       "contractId": 913046296,
@@ -1706,11 +1706,11 @@
       "description": "TEM 16APR27 60 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 10.125,
-      "marketValue": -1012.5,
+      "marketPrice": 9.95,
+      "marketValue": -995,
       "currency": "USD",
       "averagePrice": 8.81434531,
-      "unrealizedPnl": -131.065469
+      "unrealizedPnl": -113.565469
     },
     {
       "contractId": 944569185,
@@ -1718,11 +1718,11 @@
       "description": "TSLL 31DEC26 9 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.965,
-      "marketValue": -96.5,
+      "marketPrice": 1.0194,
+      "marketValue": -101.94,
       "currency": "USD",
       "averagePrice": 0.8245099,
-      "unrealizedPnl": -14.04901
+      "unrealizedPnl": -19.48901
     },
     {
       "contractId": 944567004,
@@ -1730,11 +1730,11 @@
       "description": "TSLL 31DEC26 12 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.1552,
-      "marketValue": -15.52,
+      "marketPrice": 0.1201,
+      "marketValue": -12.01,
       "currency": "USD",
       "averagePrice": 0.51451629,
-      "unrealizedPnl": 35.931629
+      "unrealizedPnl": 39.441629
     },
     {
       "contractId": 944567139,
@@ -1742,11 +1742,11 @@
       "description": "TSLL 31DEC26 13 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.102,
-      "marketValue": -10.2,
+      "marketPrice": 0.0518,
+      "marketValue": -5.18,
       "currency": "USD",
       "averagePrice": 0.30232061,
-      "unrealizedPnl": 20.032061
+      "unrealizedPnl": 25.052061
     },
     {
       "contractId": 838077974,
@@ -1754,11 +1754,11 @@
       "description": "TSLL 15JAN27 12 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 3.5267,
-      "marketValue": -352.67,
+      "marketPrice": 3.6146,
+      "marketValue": -361.46,
       "currency": "USD",
       "averagePrice": 2.88939986,
-      "unrealizedPnl": -63.730014
+      "unrealizedPnl": -72.520014
     },
     {
       "contractId": 838077077,
@@ -1766,11 +1766,11 @@
       "description": "TSLL 15JAN27 17 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.072,
-      "marketValue": -7.2,
+      "marketPrice": 0.0396,
+      "marketValue": -3.96,
       "currency": "USD",
       "averagePrice": 0.46440442,
-      "unrealizedPnl": 39.240442
+      "unrealizedPnl": 42.480442
     },
     {
       "contractId": 868714349,
@@ -1790,11 +1790,11 @@
       "description": "VICI 19MAR27 27.5 C",
       "assetClass": "OPT",
       "position": -3,
-      "marketPrice": 0.151,
-      "marketValue": -45.3,
+      "marketPrice": 0.1532,
+      "marketValue": -45.96,
       "currency": "USD",
       "averagePrice": 0.183695693,
-      "unrealizedPnl": 9.808708
+      "unrealizedPnl": 9.148708
     },
     {
       "contractId": 923636029,
@@ -1802,11 +1802,11 @@
       "description": "XE 19JAN29 22.5 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 16.204,
-      "marketValue": -1620.4,
+      "marketPrice": 16.1772,
+      "marketValue": -1617.72,
       "currency": "USD",
       "averagePrice": 13.07742995,
-      "unrealizedPnl": -312.657005
+      "unrealizedPnl": -309.977005
     },
     {
       "contractId": 944980382,
@@ -1814,11 +1814,11 @@
       "description": "ZETA 31DEC26 28 P",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 0.5327,
-      "marketValue": -53.27,
+      "marketPrice": 0.2007,
+      "marketValue": -20.07,
       "currency": "USD",
       "averagePrice": 1.69956197,
-      "unrealizedPnl": 116.686197
+      "unrealizedPnl": 149.886197
     },
     {
       "contractId": 909515464,
@@ -1826,133 +1826,37 @@
       "description": "ZETA 15DEC28 35 C",
       "assetClass": "OPT",
       "position": -1,
-      "marketPrice": 12.7445,
-      "marketValue": -1274.45,
+      "marketPrice": 13.3033,
+      "marketValue": -1330.33,
       "currency": "USD",
       "averagePrice": 16.25926204,
-      "unrealizedPnl": 351.476204
+      "unrealizedPnl": 295.596204
     }
   ],
   "recentTrades": [
     {
-      "tradeId": "1687669715",
-      "symbol": "SPX",
-      "secType": "OPT",
+      "tradeId": "1688237230",
+      "symbol": "GBP.HKD",
+      "secType": "CASH",
       "side": "SELL",
-      "size": 1,
-      "price": 20.3,
-      "tradeTime": "2026-12-07T14:57:32Z",
-      "commission": 1.60528,
-      "netAmount": 2030,
-      "realizedPnl": 0,
-      "expiry": "2026-12-11",
-      "strike": 7000,
-      "putCall": "P"
+      "size": 220.77,
+      "price": 10.16865,
+      "tradeTime": "2026-12-08T04:07:38Z",
+      "commission": 1.83966,
+      "netAmount": 2244.9328605,
+      "realizedPnl": 0
     },
     {
-      "tradeId": "1687669700",
-      "symbol": "SPX",
-      "secType": "OPT",
+      "tradeId": "1688526568",
+      "symbol": "PFE",
+      "secType": "STK",
       "side": "BUY",
-      "size": 1,
-      "price": 19,
-      "tradeTime": "2026-12-07T14:57:32Z",
-      "commission": 1.60528,
-      "netAmount": 1900,
-      "realizedPnl": 0,
-      "expiry": "2026-12-11",
-      "strike": 6990,
-      "putCall": "P"
-    },
-    {
-      "tradeId": "1687720728",
-      "symbol": "BABA",
-      "secType": "OPT",
-      "side": "SELL",
-      "size": 1,
-      "price": 1.34,
-      "tradeTime": "2026-12-07T15:31:22Z",
-      "commission": 0.5250604,
-      "netAmount": 134,
-      "realizedPnl": 0,
-      "expiry": "2027-01-22",
-      "strike": 100,
-      "putCall": "C"
-    },
-    {
-      "tradeId": "1687720743",
-      "symbol": "BABA",
-      "secType": "OPT",
-      "side": "BUY",
-      "size": 1,
-      "price": 0.33,
-      "tradeTime": "2026-12-07T15:31:22Z",
-      "commission": 0.5223,
-      "netAmount": 33,
-      "realizedPnl": 34.953979,
-      "expiry": "2026-12-11",
-      "strike": 92,
-      "putCall": "C"
-    },
-    {
-      "tradeId": "1687798467",
-      "symbol": "ASST",
-      "secType": "OPT",
-      "side": "SELL",
-      "size": 1,
-      "price": 0.74,
-      "tradeTime": "2026-12-07T15:59:13Z",
-      "commission": 1.0168044,
-      "netAmount": 74,
-      "realizedPnl": 0,
-      "expiry": "2027-01-22",
-      "strike": 8,
-      "putCall": "P"
-    },
-    {
-      "tradeId": "1687675507",
-      "symbol": "AEO",
-      "secType": "OPT",
-      "side": "SELL",
-      "size": 1,
-      "price": 0.51,
-      "tradeTime": "2026-12-07T15:00:45Z",
-      "commission": 0.5233506,
-      "netAmount": 51,
-      "realizedPnl": 0,
-      "expiry": "2027-01-08",
-      "strike": 18.5,
-      "putCall": "P"
-    },
-    {
-      "tradeId": "1687675551",
-      "symbol": "AEO",
-      "secType": "OPT",
-      "side": "BUY",
-      "size": 1,
-      "price": 0.15,
-      "tradeTime": "2026-12-07T15:00:45Z",
-      "commission": 0.5223,
-      "netAmount": 15,
-      "realizedPnl": 20.711638,
-      "expiry": "2026-12-11",
-      "strike": 19,
-      "putCall": "P"
-    },
-    {
-      "tradeId": "1686356888",
-      "symbol": "9880",
-      "secType": "OPT",
-      "side": "SELL",
-      "size": 5,
-      "price": 1.06,
-      "tradeTime": "2026-12-07T00:48:18Z",
-      "commission": 20.5,
-      "netAmount": 265,
-      "realizedPnl": 0,
-      "expiry": "2026-12-30",
-      "strike": 72.5,
-      "putCall": "C"
+      "size": 1.4434,
+      "price": 28.93,
+      "tradeTime": "2026-12-08T09:36:15Z",
+      "commission": 0.042081264,
+      "netAmount": 41.757562,
+      "realizedPnl": 0
     }
   ]
 }
